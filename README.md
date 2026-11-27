@@ -87,6 +87,8 @@ Here take my stamp etc collection to know a little more about me (maybe.) (They 
 <img width="99" height="56" alt="tumblr_ad846f256d334504213fb61cb706a49b_c9607d90_100" src="https://github.com/user-attachments/assets/f0e7c3e4-fa03-42a3-b539-eda36a59a258" />
 <img width="99" height="56" alt="tumblr_99c5a1224d85d3aa139ce04005e58ef5_e079597a_100" src="https://github.com/user-attachments/assets/aee0dc5c-e234-411f-9026-b8e4e87ff7f8" />
 <img width="99" height="56" alt="tumblr_7017956e60e15b3f6407234162b9a146_2704811a_100" src="https://github.com/user-attachments/assets/7cab611c-7a92-4703-8557-d8c3c12f79ae" />
+<img width="99" height="56" alt="tumblr_6b18313dec00ed29a2d104b8b9187664_746f0b58_250" src="https://github.com/user-attachments/assets/497bff24-cd45-40cf-89d7-458f3d3d0172" />
+<img width="99" height="56" alt="tumblr_80aa833c573c8d2f5e1d8b643411afee_b4e8bb1f_250" src="https://github.com/user-attachments/assets/02e04f0c-0aff-45be-9dfe-705af8a20d46" />
 
 
 
